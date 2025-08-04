@@ -1,0 +1,65 @@
+h1 {
+      display: flex;
+      justify-content: center;
+}
+
+h2 {
+      display: flex;
+      justify-content: center;
+}
+
+.box-container {
+      display: flex;
+      justify-content: center;
+}
+
+.box {
+      height: 200px;
+      width: 200px;
+      border: 10px solid #000;
+      margin: 2rem;
+      border-radius: 50%;
+}
+
+.red {
+      background-color: #d95980;
+}
+
+.yellow {
+      background-color: #f99b45;
+}
+
+.green {
+      background-color: #63aac0;
+}
+
+.purple {
+      background-color: #819ff9;
+}
+
+.flash {
+      background-color: #fff0df;
+      box-shadow: 0 0 20px #fff;
+      transform: scale(1.1);
+      transition: ease-in-out 0.2s;
+}
+
+.game-over {
+      background-color: red;
+}
+
+body {
+  background: linear-gradient(135deg, #d95980, #63aac0, #819ff9, #f99b45);
+  background-size: 300% 300%;  /* slightly smaller for better blend */
+  animation: gradient 10s ease infinite;
+  margin: 0; /* in case body is overflowing */
+  padding: 0;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+@keyframes gradient {
+  0% { background-position: 0% 0%; }
+  50% { background-position: 100% 100%; }
+  100% { background-position: 0% 0%; }
+}
